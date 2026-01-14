@@ -1,0 +1,12 @@
+# [Ctrl]+[Alt]+[R] で各セクションを実行
+
+@service_id = cb522otoql
+@api_key = dbo4N4ipvmulpJpJymIPGhDPAJ29pSiCNNxA
+@post_id = 7rmdjcotq0jk
+### 全投稿の取得
+GET https://{{service_id}}.microcms.io/api/v1/posts
+X-MICROCMS-API-KEY : {{api_key}}
+
+### 単投稿の取得
+GET https://{{service_id}}.microcms.io/api/v1/posts/{{post_id}}
+X-MICROCMS-API-KEY : {{api_key}}
